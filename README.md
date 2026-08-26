@@ -29,8 +29,8 @@ The projects demonstrate core AI concepts including:
 ## 1. Clone the Repository
 
 ```bash
-git clone <your-repository-link>
-cd <repository-name>
+git clone  (https://github.com/surturn/aiStudies)
+cd aiStudies
 ````
 
 ---
